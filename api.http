@@ -1,0 +1,14 @@
+# GET https://dummyjson.com/products
+
+
+POST https://dummyjson.com/posts/add
+Content-Type: application/json
+
+{
+  
+  "id": 252,
+  "title": "I am in love with someone.",
+  "userId": 5
+
+}
+
